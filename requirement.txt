@@ -1,0 +1,13 @@
+langchain-openai
+langchain-core
+langchain-community
+uvicorn
+sse-starlette
+python-dotenv
+ipykernel
+streamlit
+langserve
+bs4
+pypdf
+faiss-cpu
+langchain-classic
